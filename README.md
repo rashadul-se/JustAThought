@@ -20,10 +20,10 @@ My ( She/Her/Hers ) just died on the wedding day. Do I postpone my wedding?
 ### Full report 
 https://www.washingtonpost.com/advice/2026/11/30/my-sister-suddenly-died-do-i-postpone-my-wedding/
 
-## Case: Industry 5.0
+## Case: Ethics
 
 ### Take as 
-Ethical reasoning 
+Rules of Engagement, Ethics 
 
 ### Date: 
 December 5, 2026 
@@ -32,10 +32,11 @@ December 5, 2026
 Foreign Affairs and Policy
 
 ### Statement 1: 
-My kids are involved in protest and riot without our consent that is becoming a movement. Should I be with them and support them to create their identity and global impact?
-
-### Statement 2:
-My kids are involved in protest and riot with our consent that is becoming a movement. Should I be with them and support them to create their identity and global impact?
+A book has been found in the library after confirming its pages are original. The shopkeeper was told to provide two bonds. One million pound and five million pound each to mark any order of the readers reading pace or taste. Yes, the reader could liquid the bond into the market whenever he/she want. Should the reader:
+1. Use fixed page count as marker using one bond as a starting marker, and another as ending marker with an interval
+2. Sell the books with the same price as it is given with those markers at lower bidding price.
+3. What would be reading environment?
+4. What type of market would it be to use the book, and the bond?
 
 ### Full report: 
 upcoming 
@@ -48,3 +49,4 @@ upcoming
 #### Articles 
 #### Podcast 
 
+My kids are involved in protest and riot without our consent that is becoming a movement. Should I be with them and support them to create their identity?
