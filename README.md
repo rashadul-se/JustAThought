@@ -37,3 +37,14 @@ My kids are involved in protest and riot without our consent that is becoming a 
 ### Statement 2:
 My kids are involved in protest and riot with our consent that is becoming a movement. Should I be with them and support them to create their identity and global impact?
 
+### Full report: 
+upcoming 
+
+### Reference 
+
+#### Books 
+#### List of society and type of groups 
+#### Journal 
+#### Articles 
+#### Podcast 
+
